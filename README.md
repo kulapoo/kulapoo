@@ -5,7 +5,7 @@
 </p>
 
 > [!NOTE]
-> **Open to work.** Remote, hybrid or on-site.
+> **Open to work.** Remote, hybrid or on-site. Contact: [jptcnde@gmail.com](mailto:jptcnde@gmail.com)
 
 ### 👤 Who?
 

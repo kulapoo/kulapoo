@@ -8,6 +8,8 @@
 
 I build **Rust desktop tooling, AI-enabled apps, and full-stack web products**. Most of my open-source work lives under [l1br3-io](https://github.com/l1br3-io): free software with no paywalls and no tracking.
 
+Most apps I've built over the years are internal or proprietary (fintech, payments, SaaS), so they never made it to GitHub. What's here is the work I build and release in the open.
+
 The tools I reach for:
 
 - **Rust:** Leptos, Axum, Tokio, Serde, Tauri, GPUI

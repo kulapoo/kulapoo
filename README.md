@@ -1,9 +1,11 @@
 <h1 align="center">Senior Full-Stack Engineer · Agentic AI Builder · Rust Engineer</h1>
 <p align="center"><b>10+ years shipping production software</b></p>
-<p align="center"><b>Open to remote roles</b></p>
 <p align="center">
   <a href="https://l1br3-io.github.io/libre-website/">l1br3: free software for everyone</a>
 </p>
+
+> [!NOTE]
+> **Open to work.** Remote, hybrid or on-site.
 
 ### 👤 Who?
 

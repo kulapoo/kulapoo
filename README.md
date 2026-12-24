@@ -34,7 +34,7 @@ The tools I reach for:
 #### 🤖 AI agents and apps
 
 - **🤖 [omatik](https://github.com/l1br3-io/omatik).** *(in development)* Light AI agent core that runs anywhere a shell exists: laptop, server, CI or Raspberry Pi. One static binary, zero configuration, no telemetry, and every run recorded.
-- **💭 [memory-of-you](https://github.com/l1br3-io/memory-of-you).** *(in development)* Your personal AI consciousness: ask questions about your own past, answered from your Telegram history.
+- **💭 [memory-of-you](https://github.com/l1br3-io/memory-of-you).** Your personal AI consciousness: ask questions about your own past, answered from your chat history and other sources.
 
 #### 🦀 Rust desktop tools
 

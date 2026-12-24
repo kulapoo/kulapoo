@@ -28,7 +28,7 @@ The tools I reach for:
 - **🏝️ [Experience Maldives](https://experiencemaldivesnow.com).** A full-stack campaign platform, shipped end to end in one month: responsive UI, CMS-driven offers, and a gallery.
 - **🍅 [Pomotoro](https://kulapoo.github.io/pomotoro/).** Site for my native Pomodoro focus timer.
 - **🔎 [smart-search-web-component](https://kulapoo.github.io/smart-search-web-component/).** Live demo of a search input that drops into any page or framework.
-- **🐝 [leadbuzz-ai](https://github.com/l1br3-io/leadbuzz-ai).** *(in development)* Mobile-first lead CRM for solo sellers: captures leads from ads, web forms and events into one inbox, then buzzes the seller to reply from their own WhatsApp.
+- **🐝 [leadbuzz-ai](https://github.com/l1br3-io/leadbuzz-ai).** *(in development)* Mobile-first lead CRM for solo sellers: captures leads from ads, web forms and events into one inbox, then buzzes the seller to reply from their own social and messaging apps.
 
 #### 🤖 AI agents and apps
 

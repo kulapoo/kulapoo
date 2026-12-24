@@ -41,9 +41,9 @@ The tools I reach for:
 - **⬇️ [DropTerm](https://github.com/l1br3-io/dropterm).** Quake-style drop-down terminal in Rust on GPUI. A true layer-shell overlay, toggled by a global shortcut.
 - **🚪 [Airlock](https://github.com/l1br3-io/cosmic-ext-airlock).** Workspace-isolated Alt+Tab for the COSMIC desktop. It only lists the windows on your current workspace.
 - **📸 [flintshot](https://github.com/l1br3-io/flintshot).** Cross-platform screenshot capture and annotation in pure Rust. Native on Wayland and COSMIC, at home on X11, macOS and Windows.
-- **🎞️ [Castify](https://github.com/l1br3-io/castify).** *(in development)* Personal media server that unifies videos from the cloud storage you already pay for into one self-hosted, searchable library.
-- **🎧 [TaleTrek](https://github.com/l1br3-io/taletrek).** *(in development)* Turns any ebook into an audiobook with on-device TTS. No cloud, no API keys.
-- **🗂️ [Itala](https://github.com/l1br3-io/itala).** *(in development)* Plugin-first knowledge management: storage, editing, search, sync and AI are all plugins around a thin kernel.
+- **🎞️ [Castify](https://github.com/l1br3-io/castify).** Personal media server that unifies videos from the cloud storage you already pay for into one self-hosted, searchable library.
+- **🎧 [TaleTrek](https://github.com/l1br3-io/taletrek).** Turns any ebook into an audiobook with on-device TTS. No cloud, no API keys.
+- **🗂️ [Itala](https://github.com/l1br3-io/itala).** Plugin-first knowledge management: storage, editing, search, sync and AI are all plugins around a thin kernel.
 - **🍅 [Pomotoro](https://github.com/kulapoo/pomotoro).** Pomodoro focus timer in Rust + Tauri, with task queues, automatic work/break cycling and screen-blocking breaks.
 
 #### 🧩 Rust and web libraries

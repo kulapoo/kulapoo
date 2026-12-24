@@ -1,11 +1,12 @@
 <h1 align="center">Senior Full-Stack Engineer · Agentic AI Builder · Rust Engineer</h1>
 <p align="center"><b>10+ years shipping production software</b></p>
 <p align="center">
+  <a href="https://www.jptcnde.com/">Portfolio: jptcnde.com</a> ·
   <a href="https://l1br3-io.github.io/libre-website/">l1br3: free software for everyone</a>
 </p>
 
 > [!NOTE]
-> **Open to work.** Contact: [jptcnde@gmail.com](mailto:jptcnde@gmail.com)
+> **Open to work.** Contact: [jptcnde@gmail.com](mailto:jptcnde@gmail.com) · Portfolio: [www.jptcnde.com](https://www.jptcnde.com/)
 
 ### 👤 Who?
 

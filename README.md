@@ -68,7 +68,7 @@ The tools I reach for:
 - [shiva #118](https://github.com/igumnoff/shiva/pull/118). Fixed Markdown list generation for nested lists.
 - [tuono #651](https://github.com/tuono-labs/tuono/pull/651). Added a `form_data` method to the server-side request, documented in [tuono-documentation #66](https://github.com/tuono-labs/tuono-documentation/pull/66) and [#100](https://github.com/tuono-labs/tuono-documentation/pull/100).
 - [rustsn #23](https://github.com/evgenyigumnov/rustsn/pull/23). Added PHP support.
-- [rustsn #11](https://github.com/evgenyigumnov/rustsn/pull/11). Added a `.gitignore`.
+- and more.
 
 ---
 
